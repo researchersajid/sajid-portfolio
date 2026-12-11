@@ -224,11 +224,28 @@ export async function dispatchContactBehindTheScenes(
   record: ContactExportRow
 ): Promise<DeliveryDispatchSummary> {
   const sheetSaved = appendToLocalSheet(record);
-  const [googleSheetSynced, emailSent, whatsappSent] = await Promise.all([
-    postJsonWebhook(process.env.GOOGLE_SHEETS_WEBHOOK_URL, { ...record }),
-    sendEmailNotification(record),
-    sendWhatsAppNotification(record),
-  ]);
+
+  // Safely attempt Google Sheets webhook and other notifications without throwing unhandled exceptions
+  let googleSheetSynced = false;
+  try {
+    googleSheetSynced = await postJsonWebhook(process.env.GOOGLE_SHEETS_WEBHOOK_URL, { ...record });
+  } catch {
+    googleSheetSynced = false;
+  }
+
+  let emailSent = false;
+  try {
+    emailSent = await sendEmailNotification(record);
+  } catch {
+    emailSent = false;
+  }
+
+  let whatsappSent = false;
+  try {
+    whatsappSent = await sendWhatsAppNotification(record);
+  } catch {
+    whatsappSent = false;
+  }
 
   return {
     sheetSaved,
@@ -237,3 +254,4 @@ export async function dispatchContactBehindTheScenes(
     whatsappSent,
   };
 }
+
