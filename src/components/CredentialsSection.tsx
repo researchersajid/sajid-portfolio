@@ -6,7 +6,7 @@ import {
   SKILL_GROUPS,
   TRAININGS_AND_COURSES,
   WORK_EXPERIENCE,
-} from '../data/portfolio';
+} from '../content/portfolio';
 
 export function CredentialsSection() {
   const prefersReducedMotion = useReducedMotion();

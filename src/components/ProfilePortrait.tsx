@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
-import { PROFILE } from '../data/portfolio';
+import { PROFILE } from '../content/portfolio';
 
 interface ProfilePortraitProps {
   hasProfilePhoto: boolean;

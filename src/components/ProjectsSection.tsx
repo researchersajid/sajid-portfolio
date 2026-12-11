@@ -10,7 +10,7 @@ import {
   Play,
 } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { PROJECT_ITEMS, type ProjectCategory, type ProjectItem } from '../data/portfolio';
+import { PROJECT_ITEMS, type ProjectCategory, type ProjectItem } from '../content/portfolio';
 import { isSafeExternalUrl } from '../lib/contactSecurity';
 import {
   PROJECT_CATEGORIES,

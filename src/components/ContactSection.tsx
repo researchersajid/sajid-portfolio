@@ -9,7 +9,7 @@ import {
   Send,
 } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { PROFILE } from '../data/portfolio';
+import { PROFILE } from '../content/portfolio';
 import { isSafeExternalUrl, validateContactPayload } from '../lib/contactSecurity';
 import { ProfilePortrait } from './ProfilePortrait';
 

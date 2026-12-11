@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { ArrowUpRight, BookOpen, Eye, Layers, SlidersHorizontal } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { RESEARCH_ITEMS, type ResearchItem } from '../data/portfolio';
+import { RESEARCH_ITEMS, type ResearchItem } from '../content/portfolio';
 import { isSafeExternalUrl } from '../lib/contactSecurity';
 import type { DetailModalContent } from './DetailModal';
 

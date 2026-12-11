@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { ArrowDownRight, ArrowUpRight, Github, Linkedin } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { HERO_METRICS, HERO_PILLARS, PROFILE } from '../data/portfolio';
+import { HERO_METRICS, HERO_PILLARS, PROFILE } from '../content/portfolio';
 import { isSafeExternalUrl } from '../lib/contactSecurity';
 import { AnimatedCounter } from './InteractivePrimitives';
 import { ProfilePortrait } from './ProfilePortrait';

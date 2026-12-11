@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Award, ChevronDown, GraduationCap } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { EDUCATION_TIMELINE, PROFILE } from '../data/portfolio';
+import { EDUCATION_TIMELINE, PROFILE } from '../content/portfolio';
 import { ProfilePortrait } from './ProfilePortrait';
 
 interface AboutSectionProps {

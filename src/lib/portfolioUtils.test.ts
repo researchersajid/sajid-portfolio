@@ -5,7 +5,7 @@ import {
   PROJECT_ITEMS,
   SKILL_GROUPS,
   WORK_EXPERIENCE,
-} from '../data/portfolio';
+} from '../content/portfolio';
 import {
   filterProjectsByCategory,
   formatCounterValue,

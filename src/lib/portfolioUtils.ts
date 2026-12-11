@@ -1,4 +1,4 @@
-import type { ProjectCategory, ProjectItem } from '../data/portfolio';
+import type { ProjectCategory, ProjectItem } from '../content/portfolio';
 
 export const PROJECT_CATEGORIES: ProjectCategory[] = [
   'All',

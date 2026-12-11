@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Menu, Moon, Sun, X } from 'lucide-react';
 import { motion, useScroll, useSpring } from 'motion/react';
-import { PROFILE } from '../data/portfolio';
+import { PROFILE } from '../content/portfolio';
 
 export type ThemeMode = 'dark' | 'light';
 
